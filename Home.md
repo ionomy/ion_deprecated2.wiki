@@ -14,6 +14,7 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 **Official Channels**
 <br>
 
+[https://ionomy.com](https://ionomy.com) ionomy home page<br>
 [https://ionomy.com/news](https://ionomy.com/news) ionomy news feed<br>
 [https://twitter.com/ionomics](https://twitter.com/ionomics) ionomy.com news feed<br>
 [https://twitter.com/ionomySupport](https://twitter.com/ionomySupport) ionomy technical support (Twitter)<br>
@@ -27,7 +28,17 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 [https://twitter.com/ionbits](https://twitter.com/ionbits) ionomy news feed<br>
 [https://ionomy.slack.com](https://ionomy.slack.com) ION Slack community chat channels<br>
 [https://ion.community](https://ion.community) ion community forum<br>
+
+**Please like, subscribe and share the above links and channels.**<br>
+
+**General Links** 
+
+[http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr Coinz)<br>
+[http://masternodes.ionomy.com](http://masternodes.ionomy.com/) Visual live Masternodes GUI (Credit to woh_jason)<br>
+[https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Trading 
+exchange - Bittrex
+
 <br>
-Please like, subscribe and share the above links and channels.<br>
+
 <br>
 Technical support email is support@ionomy.com, available 24 hours a day, 365 days a year.<br>
