@@ -36,7 +36,9 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 [http://ion.nodes4u.co/](http://ion.nodes4u.com/) ION Masternode Growth and Revenue (Credit to Mr Coins)<br>
 [http://masternodes.ionomy.com](http://masternodes.ionomy.com/) Visual live Masternodes GUI (Credit to woh_jason)<br>
 [https://bittrex.com/Market/Index?MarketName=BTC-ION](https://bittrex.com/Market/Index?MarketName=BTC-ION) Trading 
-exchange - Bittrex
+exchange - Bittrex<br>
+[http://ionomy.wiki](http://ionomy.wiki) The ionomy wiki 
+
 
 <br>
 
