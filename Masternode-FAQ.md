@@ -46,8 +46,8 @@ _Diagram 4: Procedure to activate a masternode._
 
 In theory, malicious actors could also run ION masternodes, but not provide any of the quality service that is required of the rest of the network. To reduce this possibility and discourage people from using the system to their advantage, all nodes must regularly ping the rest of the ION masternode network to ensure they remain active. This work is done through a selection of 2 quorums per block. At every new block hash, Quorum A checks the service of Quorum B. Quorum A are the closest nodes to the current hash, while Quorum B are the furthest nodes from said hash.
 
-* Masternode A (1) checks Masternode B (rank 2300)
-* Masternode A (2) checks Masternode B (rank 2299)
-* Masternode A (3) checks Masternode B (rank 2298)
+1. Masternode A (1) checks Masternode B (rank 2300)
+1. Masternode A (2) checks Masternode B (rank 2299)
+1. Masternode A (3) checks Masternode B (rank 2298)
 
 The masternode network is self-monitoring. Approximately 1% of the network will be checked for each block added to the blockchain. This results in the entire masternode network being checked approximately six times per day. To maintain this trustless system, nodes are selected randomly via the quorum system; the network also requires a minimum of six violations in order to deactivate a node (Duffield and Diaz, 2015).
