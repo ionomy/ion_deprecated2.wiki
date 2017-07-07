@@ -7,7 +7,7 @@
  
 **Add Silknetwork Source for libdb4.8**
 
-`sudo add-apt-repository ppa:silknetwork/silknetwork`
+`sudo add-apt-repository ppa:ionomy/ioncoin`
 `sudo apt-get update`
  
 **Install libdb4.8**
