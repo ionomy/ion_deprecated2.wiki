@@ -1,5 +1,7 @@
  ### Welcome to the ION wiki! - for all you digital currency gaming needs.<br>
 <br>
+This is the code and compiling wiki, for the main ionomy articles wiki visit [http://ionomy.wiki](http://ionomy.wiki)
+
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to nearly all users.<br>
 <br>
 The ionomy.com website is a full featured financial platform that’s easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coin. Users can deposit ION into staking wallets to get even more ION at fixed rates of return, paid daily.
