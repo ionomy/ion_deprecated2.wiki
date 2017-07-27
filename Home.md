@@ -1,6 +1,11 @@
  ### Welcome to the ION wiki! - for all you digital currency gaming needs.<br>
 <br>
-This is the code and compiling wiki, for the main ionomy articles wiki visit [http://ionomy.wiki](http://ionomy.wiki)
+This is the code and compiling wiki, for the main ionomy articles wiki visit:
+<br>
+<br>
+
+[http://ionomy.wiki](http://ionomy.wiki)
+
 
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to nearly all users.<br>
 <br>
