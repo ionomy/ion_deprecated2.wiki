@@ -2,7 +2,7 @@
 
 **Tested on Vultr VPS – Ubuntu 16.04**
 
-****Log in to your VPS****
+**Log in to your VPS**
 
 	Check your OS   
 
