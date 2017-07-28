@@ -4,9 +4,9 @@
 
 **Log in to your VPS**
 
-	Check your OS   
+	Check your OS 
 
-        `lsb_release -a`
+        lsb_release -a
 
 **Recommend change password** to a new secure one that only you know instead of default one supplied
 	
@@ -14,11 +14,11 @@
 
 **Ensure that your system is up to date and fully patched**
 
-	`apt-get update -y && apt-get upgrade -y && apt-get autoremove -y`
+	apt-get update -y && apt-get upgrade -y && apt-get autoremove -y
 
 **Install Dependencies**
 
-	`apt-get install git build-essential libtool autotools-dev autoconf pkg-config libssl-dev libcrypto++-dev libevent-dev automake libminiupnpc-dev libgmp-dev libboost-all-dev`
+	apt-get install git build-essential libtool autotools-dev autoconf pkg-config libssl-dev libcrypto++-dev libevent-dev automake libminiupnpc-dev libgmp-dev libboost-all-dev
 
 `add-apt-repository ppa:silknetwork/silknetwork`
 	
@@ -32,7 +32,7 @@
 
 Clone the ionomy github repository
 
-	``git clone https://github.com/cevap/ion  ion``
+	git clone https://github.com/cevap/ion  ion
 
 **Compile the ION Daemon (Server)**
 
@@ -50,14 +50,14 @@ Clone the ionomy github repository
 
 **Create the wallet directory** .ioncoin. **The ion daemon client will look for the ioncoin.conf file in this directory.**
 
-		`mkdir .ioncoin`
+		mkdir .ioncoin
 
-		`cd .ionomy`
+		cd .ionomy
 
 
 **Setting up a single masternode on daemon (iond)**
 
-	`nano ioncoin.conf`
+	nano ioncoin.conf
 
 	copy/paste or type the end of document example in to ioncoin.conf and make changes to fit your masternode
 
@@ -92,29 +92,29 @@ Open blank document to copy/paste key to/from
 
 	**Get default wallet address**
 
-		`./iond listreceivedbyaddress 0 true`
+		./iond listreceivedbyaddress 0 true
 
 	**Create a new wallet address**
 
-		`./iond getnewaddress <optional account name>`
+		./iond getnewaddress <optional account name>
 
 	**Import a wallet private key**
 
-		`./iond importprivkey <key> <optional account name>`
+		./iond importprivkey <key> <optional account name>
 
 **Get your wallet private key and store somewhere safe and secure, ONLY way to recover if wallet.dat or VPS is lost**
 
-	`./iond dumpprivkey <wallet address>`
+	./iond dumpprivkey <wallet address>
 
 **Encrypt your wallet (optional but recommended) don’t forget password, no way to recover**
 
-	`./iond encryptwallet "yourwalletpassword"`
+	./iond encryptwallet "yourwalletpassword"
 
 **Start masternode**
 
 	Before blockchain is synched, masternode cannot be started
 
-	Use  `/root/ion/src/iond -datadir=.ioncoin masternode debug`  to check status of blockchain sync (can take around an hour to sync)
+	Use  /root/ion/src/iond -datadir=.ioncoin masternode debug  to check status of blockchain sync (can take around an hour to sync)
 		**Message :** Masternode Sync in progress. Must wait until sync is complete to start masternode.
 
 	After blockchain is synched, masternode can be started
@@ -147,10 +147,10 @@ maxconnections=200<br>
 
 **note:** If you get an error message like "sudo: add-apt: command not found" then you will need to perform the following commands to get the latest version of GIT installed'. Once you have done this try the command above again
 
-  `apt-get install software-properties-common python-software-properties`<br> 
-  `add-apt-repository ppa:git-core/ppa`<br> 
-  `apt-get update`<br>
-  `apt-get install git`<br>
+  apt-get install software-properties-common python-software-properties<br> 
+  add-apt-repository ppa:git-core/ppa<br> 
+  apt-get update<br>
+  apt-get install git<br>
 
 **Expand Your Swap File**
 
