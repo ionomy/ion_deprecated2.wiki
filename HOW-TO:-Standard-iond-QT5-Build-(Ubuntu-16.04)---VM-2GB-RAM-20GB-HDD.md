@@ -149,3 +149,5 @@ At the bottom of the file, you need to add a line that will tell the operating s
 ctrl+o #to save<br>
 enter #to confirm<br>
 ctrl+x #to exit<br>
+
+Massive Appreciation to Psionic for this guide.
