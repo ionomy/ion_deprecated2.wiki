@@ -20,7 +20,7 @@
 
 	apt-get install git build-essential libtool autotools-dev autoconf pkg-config libssl-dev libcrypto++-dev libevent-dev automake libminiupnpc-dev libgmp-dev libboost-all-dev
 
-`add-apt-repository ppa:silknetwork/silknetwork`
+`sudo add-apt-repository ppa:ionomy/ioncoin`
 	
 `apt-get update`
 
