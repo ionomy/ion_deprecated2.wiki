@@ -17,32 +17,6 @@ https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.
 ***
 #Current Bounties Under Development
 
-##IONJ - ion Java
-###Bounty Reward: 10,000 ion
-
-**ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
-
-**Delivered options must include:** encryption, fee calculation, multi-signing, deterministic key derivation, pluggable coin selection/coin control, extensions support and event listeners,  both async and thread-per-connection for network IO, and command line tools
-
-**References/Resources:** 
-**Bitcoinj Project:** https://bitcoinj.github.io/
-**Blackcoinj Git:** https://github.com/janko33bd/bitcoinj/tree/blackcoinj
-**Dash Java:** https://github.com/fiveruns/dash-java
-
-***
-
-##Mobile Wallet (ionj dependent)
-###Bounty Reward: 5000 ion
-
-
-**Mobile Wallet** - Deliver working mobile wallet for ios and Android.
-
-**Delivered options must include:** Acceptance/approval on Google Play and Apple App Store. Full Send and Receive wallet functions, address creation and backup, csv transaction/history export, address book,  encryption, block explorer, command line tools and coin control options.
-
-**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **  
-
-***
-
 ##Electrum wallet
 ###Bounty reward: 5000 ion
 
@@ -72,6 +46,41 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 # Completed Bounties
 
+##IONJ - ion Java
+###Bounty Reward: 10,000 ion
+
+**ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
+
+**Delivered options must include:** encryption, fee calculation, multi-signing, deterministic key derivation, pluggable coin selection/coin control, extensions support and event listeners,  both async and thread-per-connection for network IO, and command line tools
+
+**References/Resources:** 
+**Bitcoinj Project:** https://bitcoinj.github.io/
+**Blackcoinj Git:** https://github.com/janko33bd/bitcoinj/tree/blackcoinj
+**Dash Java:** https://github.com/fiveruns/dash-java
+
+*************************************************
+
+_**Bounty Completed 8.6.2017** Payment transaction: https://chainz.cryptoid.info/ion/tx.dws?574f87410423b17fba3f155315296b80ddbc0772a6f1417b716dc4a36a032908.htm**_
+
+***
+
+##Mobile Wallet (ionj dependent)
+###Bounty Reward: 5000 ion
+
+
+**Mobile Wallet** - Deliver working mobile wallet for ios and Android.
+
+**Delivered options must include:** Acceptance/approval on Google Play and Apple App Store. Full Send and Receive wallet functions, address creation and backup, csv transaction/history export, address book,  encryption, block explorer, command line tools and coin control options.
+
+**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **  
+
+**************************************
+
+_**Bounty Completed 8.6.2017** Payment transaction: https://chainz.cryptoid.info/ion/tx.dws?574f87410423b17fba3f155315296b80ddbc0772a6f1417b716dc4a36a032908.htm**_
+
+
+***
+
 ##Correct Artifacting and scaling issue on Linux QT
 ###Bounty reward: 1500 ion
 
@@ -79,7 +88,8 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 **Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
 
-**Delivered in ION 2.0 Rebase**
+******************************************************
+**Delivered in ION 2.0 Rebase** Payment Transaction: https://chainz.cryptoid.info/ion/tx.dws?557412.htm
 
 ****
 
@@ -90,7 +100,8 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 **Delivered options must include:** Full multi-sig integration into iond and ion qt wallets (Windows, Mac, Linux). At minimum must include 2-of-2 and 2-of-3 multisig wallet options. 
 
-**Delivered in ION 2.0 Rebase**
+******************************************************
+**Delivered in ION 2.0 Rebase** Payment Transaction: https://chainz.cryptoid.info/ion/tx.dws?557412.htm
 
 ***
 
@@ -106,7 +117,8 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 **PrivateSend How-to:** https://www.dash.org/forum/threads/privatesend-what-is-how-to.8782/  
 **DarkSend Documentation:** https://www.dash.org/wp-content/uploads/2014/10/DarkSendDocumentation.pdf  
 
-**Delivered in ION 2.0 Rebase**
+******************************************************
+**Delivered in ION 2.0 Rebase** Payment Transaction: https://chainz.cryptoid.info/ion/tx.dws?557412.htm
 
 ***
 
@@ -117,7 +129,8 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 **Delivered options must include:** Doublespend prevention. Masternode consensus, conflicting transactions and blocks are rejected. If a consensus cannot be reached, validation of the transaction occurs through standard block confirmation. Instant Send fees will be paid to the masternode network.
 
-**Delivered in ION 2.0 Rebase**
+******************************************************
+**Delivered in ION 2.0 Rebase** Payment Transaction: https://chainz.cryptoid.info/ion/tx.dws?557412.htm
 ***
 
 **Bonus Bounty Reward for delivering ion-PrivateSend and ion-InstantSend send together:** 5000 ion
