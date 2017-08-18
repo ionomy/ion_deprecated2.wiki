@@ -31,11 +31,11 @@ https://coinomi.com/AddingSupportForANewCurrency/
 ***
 
 ## ion-Testnet Block Explorer
-### Bounty Reward: 1000 ion
+### Bounty Reward: 1500 ion
 
-**ion-Testnet Explorer:** Deploy a blockchain explorer solution for the ion-testnet in order to assist with further developments and improvements to the ion core code.
+**ion Block Explorer - Mainnet and Testnet:** Deploy a blockchain explorer solution for the ion main and testnets in order to assist with further developments and improvements to the ion core code and provide additional reference and transparency for the ion blockchain.
 
-**Delivered options must include:** All historical block extraction information (Latest Blocks, block times, daily block count), richlist, active network/client/nodes, address tagging
+**Delivered options must include:** All historical block extraction information (Latest Blocks, block times, daily block count), richlist, active network/client/nodes, address tagging, inflation information.
 
 **References/Resources:*
 **ion block explorer at Cryptoid:** https://chainz.cryptoid.info/ion/
