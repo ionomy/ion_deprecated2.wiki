@@ -33,7 +33,8 @@ As with any Cryptocurrency, individuals can also store and stake their ION on lo
 <br>
 
 [https://twitter.com/ionbits](https://twitter.com/ionbits) ionomy news feed<br>
-[https://ionomy.slack.com](https://ionomy.slack.com) ION Slack community chat channels<br>
+[https://discord.gg/v2AQhpg](https://discord.gg/v2AQhpg) ION Discord chat channels<br>
+[https://t.me/ionomy](https://t.me/ionomy) Ion Telegram Group <br>
 [https://ion.community](https://ion.community) ion community forum<br>
 
 **Please like, subscribe and share the above links and channels.**<br>
