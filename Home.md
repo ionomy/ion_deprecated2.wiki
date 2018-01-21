@@ -1,1 +1,1 @@
-Why is this not private? Lol, I just deleted everything? Devil's advocate I guess. Check me out at http://louishong.com
+Why is this not secured for editing? Lol, I just deleted everything. Devil's advocate I guess. Check me out at http://louishong.com
