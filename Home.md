@@ -1,1 +1,1 @@
-Why is this not secured for editing? Lol, I just deleted everything. Devil's advocate I guess. Check me out at http://twitter.com/loolo78
+reverted
