@@ -1,1 +1,1 @@
-Why is this not private? Lol, I just deleted everything?
+Why is this not private? Lol, I just deleted everything? Devil's advocate I guess. Check me out at http://louishong.com
